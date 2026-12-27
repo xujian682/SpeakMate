@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "SpeakMate · 雅思口语练习",
-  "version": "0.1.0",
+  "version": "1.0",
   "minimum_chrome_version": "116",
   "description": "本地识别练习网页的考官声音，使用 DeepSeek 在侧栏生成参考答案。",
   "permissions": ["tabCapture", "offscreen", "sidePanel", "storage", "activeTab"],

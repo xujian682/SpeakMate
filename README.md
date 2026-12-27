@@ -6,7 +6,7 @@
 
 ## 第一次使用
 
-1. 在 GitHub 仓库首页点 **Releases**，打开最新版本，在 **Assets** 里下载 SpeakMate-0.1.0-win-x64.exe。Source code 是开发用源码。
+1. 在 GitHub 仓库首页点 **Releases**，打开最新版本，在 **Assets** 里下载 SpeakMate-1.0-win-x64.exe。Source code 是开发用源码。
 2. 双击安装。安装位置为 %LOCALAPPDATA%\Programs\SpeakMate，预留约 600 MB。安装包自带 Python 和 base.en 模型，无需安装 Python 或配置环境变量。
 3. 双击桌面 SpeakMate，看到 Ready 后保持窗口开启。首次加载可能需要一点时间。
 4. Chrome 地址栏打开 `chrome://extensions`，开启开发者模式，点「加载已解压的扩展程序」。选择安装目录中的 **extension** 文件夹。可以在选择窗口直接粘贴下面的路径。

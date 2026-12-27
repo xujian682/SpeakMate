@@ -36,7 +36,7 @@ def package(bundle, out):
         for p in sorted(bundle.rglob('*')):
             if p.is_file() and '__pycache__' not in p.parts and p.name!='direct_url.json' and 'bin' not in p.relative_to(bundle).parts[:2]:
                 z.write(p,p.relative_to(bundle))
-    target=out/'SpeakMate-0.1.0-win-x64.exe'
+    target=out/'SpeakMate-1.0-win-x64.exe'
     compiler=Path(os.environ['WINDIR'])/'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
     subprocess.run([str(compiler),'/nologo','/platform:x64','/optimize+','/r:System.IO.Compression.dll',
         '/r:System.IO.Compression.FileSystem.dll','/r:System.Windows.Forms.dll','/r:Microsoft.CSharp.dll',

@@ -14,7 +14,7 @@ class Setup {
         string temp = dest + ".install-" + Guid.NewGuid().ToString("N");
         try {
             if (Directory.Exists(dest)) throw new IOException("目录已存在，请先关闭助手并将旧目录改名备份，再安装。\n" + dest);
-            if (!test && MessageBox.Show("安装 SpeakMate 0.1.0 到以下位置？\n\n" + dest + "\n\n包含英语识别模型，需约 500 MB 可用空间。\n安装后需在 Chrome 手动加载扩展。","SpeakMate 安装",MessageBoxButtons.OKCancel) != DialogResult.OK) return 0;
+            if (!test && MessageBox.Show("安装 SpeakMate 1.0 到以下位置？\n\n" + dest + "\n\n包含英语识别模型，需约 500 MB 可用空间。\n安装后需在 Chrome 手动加载扩展。","SpeakMate 安装",MessageBoxButtons.OKCancel) != DialogResult.OK) return 0;
             Directory.CreateDirectory(temp);
             using (Stream data = Assembly.GetExecutingAssembly().GetManifestResourceStream("bundle.zip"))
             using (ZipArchive zip = new ZipArchive(data, ZipArchiveMode.Read)) {
