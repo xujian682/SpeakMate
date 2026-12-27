@@ -1,0 +1,4 @@
+faster-whisper==1.2.1
+av==16.0.1
+ctranslate2==4.6.0
+setuptools==80.9.0

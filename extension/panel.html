@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IELTS 口语助手</title><link rel="stylesheet" href="panel.css"></head>
+<body><header><div class="eyebrow">SPEAKMATE   /   IELTS</div><h1>雅思口语练习</h1><p>听考官提问，给你一个自然的开头。</p></header>
+<main>
+<details id="settings"><summary>设置 · DeepSeek 与练习偏好</summary>
+<label>DeepSeek API Key<input id="apiKey" type="password" autocomplete="off" placeholder="仅保存在此电脑的扩展中"></label>
+<label>模型名称<input id="model" value="deepseek-flash"></label>
+<div class="row"><label>练习部分<select id="part"><option value="auto">自动判断</option><option value="1">Part 1</option><option value="2">Part 2</option><option value="3">Part 3</option></select></label><label>目标分数<select id="band"><option>6.5–7</option><option>5.5–6</option><option>7–7.5</option></select></label></div>
+<label>停顿多久后开始生成<select id="silence"><option value="1000">约 1 秒（推荐）</option><option value="650">约 0.65 秒（更快，容易断句）</option><option value="1600">约 1.6 秒（适合长题目）</option></select></label>
+<label>你的背景（可选）<textarea id="profile" rows="3" placeholder="例如：大学生，住在上海，喜欢跑步。缺少的信息会使用示例经历。"></textarea></label>
+<button id="save" class="secondary">保存设置</button><p class="fine">声音在本地识别，不保存录音；识别文字、个人背景和最近两轮对话会发送给 DeepSeek。API Key 保存在本机 Chrome 扩展中，不会同步。</p>
+</details>
+<div class="controls"><button id="start">开始听题</button><button id="stop" class="secondary" disabled>暂停</button></div>
+<div id="status" role="status">正在加载…</div><p id="error" role="alert" hidden></p>
+<section><div class="section-label">识别到的题目</div><p id="question" class="question">考官的下一个问题会出现在这里。</p></section>
+<section class="answer-card"><div class="section-label">参考答案 · 示例经历可替换</div><div id="answer" class="answer" aria-live="off">先打开设置，填入你的 API Key。</div></section>
+<button id="retry" class="secondary">重新生成当前题目</button>
+<details><summary>测试接口 / 修正识别结果</summary><textarea id="manual" rows="3" placeholder="例如：Do you enjoy cooking?"></textarea><button id="test" class="secondary">生成这道题的答案</button></details>
+<p class="fine">开始前先启动本地服务，并切换到 IELTS 网页。仅捕获选中网页的播放声音；网页若回放你的录音，也会被识别。回放前请暂停听题。关闭侧栏会停止听题。</p>
+</main><script src="panel.js"></script></body></html>
